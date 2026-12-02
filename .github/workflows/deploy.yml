@@ -2,6 +2,7 @@ name: CI
 on:
   push:
     branches: [main] # only main deploys; feature/bot branches never publish
+  workflow_dispatch: # manual re-run, e.g. when a push event was dropped
 
 jobs:
   deploy:
